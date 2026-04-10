@@ -1,0 +1,61 @@
+:root {
+    /* ... (mesmas variáveis de antes) ... */
+    --link-color: var(--accent);
+    --link-hover: #1d4ed8;
+}
+
+/* 1. Melhorando a distribuição central */
+.container {
+    max-width: 900px; /* Reduzi um pouco para o conteúdo não "espalhar" tanto */
+    margin: 60px auto; /* Mais espaço no topo e fundo */
+    padding: 0 30px;   /* Mais respiro nas laterais em telas menores */
+}
+
+/* 2. Estilização dos Links <a> */
+a {
+    color: var(--link-color);
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    position: relative;
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+
+/* Efeito de destaque ao passar o mouse */
+a:hover {
+    background-color: rgba(37, 99, 235, 0.1); /* Um fundo leve com a cor de destaque */
+    color: var(--link-hover);
+}
+
+/* 3. Ajuste na Tabela para não ficar "colada" */
+.table-container {
+    margin-top: 20px;
+    background: var(--bg-card);
+    border-radius: 12px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05); /* Sombra mais suave */
+}
+
+td, th {
+    padding: 20px 24px; /* Aumentei o espaço interno das células */
+}
+
+/* 4. Título e subtitulo com mais hierarquia */
+header {
+    margin-bottom: 40px; /* Mais espaço entre o título e a tabela */
+    text-align: center;  /* Centralizar o cabeçalho ajuda na estética */
+}
+
+.header-content {
+    display: flex;
+    flex-direction: column; /* Título em cima, botão embaixo ou alinhado */
+    gap: 15px;
+    align-items: center;
+}
+
+@media (min-width: 768px) {
+    .header-content {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}
