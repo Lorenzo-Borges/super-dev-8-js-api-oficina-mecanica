@@ -8,7 +8,7 @@ API REST para o domínio de mecânica automotiva. Cada par de alunos implementa 
 
 ---
 
-## Aluno 1
+## Guilherme
 
 ### CRUD Simples: Veículos
 
@@ -103,7 +103,7 @@ Serviços executados nos veículos.
 
 ---
 
-## Aluno 2
+## José
 
 ### CRUD Simples: Peças
 
@@ -172,7 +172,7 @@ Controle de quantidade e preço das peças em estoque.
 
 ---
 
-## Aluno 3
+## Lorenzo
 
 ### CRUD Simples: Clientes
 
@@ -256,7 +256,7 @@ Agendamentos de serviços solicitados pelos clientes.
 
 ---
 
-## Aluno 4
+## Will
 
 ### CRUD Simples: Funcionários
 

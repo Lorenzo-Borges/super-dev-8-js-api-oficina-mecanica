@@ -1,0 +1,124 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+ 
+body {
+  font-family: sans-serif;
+  font-size: 15px;
+  background: #f4f4f4;
+  color: #222;
+}
+ 
+header {
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+ 
+header h1 { font-size: 1.2rem; font-weight: 600; }
+ 
+nav { display: flex; gap: 8px; }
+ 
+.tab-btn {
+  padding: 6px 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  font-size: 14px;
+}
+ 
+.tab-btn.active {
+  background: #222;
+  color: #fff;
+  border-color: #222;
+}
+ 
+main { max-width: 960px; margin: 2rem auto; padding: 0 1rem; }
+ 
+.tab-section { display: none; }
+.tab-section.active { display: block; }
+ 
+.card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+ 
+.card h2 { font-size: 1rem; margin-bottom: 1rem; color: #333; }
+ 
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  margin-bottom: 1rem;
+}
+ 
+.field label { display: block; font-size: 13px; color: #555; margin-bottom: 4px; }
+ 
+.field input,
+.field select {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+ 
+.form-actions { display: flex; gap: 8px; }
+ 
+button {
+  padding: 8px 18px;
+  border: 1px solid #222;
+  border-radius: 6px;
+  background: #222;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+}
+ 
+.btn-secondary {
+  background: transparent;
+  color: #222;
+}
+ 
+.hidden { display: none; }
+ 
+/* Tabelas */
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th { text-align: left; padding: 8px; border-bottom: 2px solid #eee; color: #666; font-size: 13px; }
+td { padding: 10px 8px; border-bottom: 1px solid #f0f0f0; }
+ 
+.btn-editar {
+  padding: 4px 10px;
+  font-size: 12px;
+  background: transparent;
+  color: #1a6fc4;
+  border-color: #1a6fc4;
+  margin-right: 4px;
+}
+ 
+.btn-remover {
+  padding: 4px 10px;
+  font-size: 12px;
+  background: transparent;
+  color: #c0392b;
+  border-color: #c0392b;
+}
+ 
+.vazio { text-align: center; color: #999; padding: 1.5rem 0; }
+ 
+/* Mensagem de feedback */
+.msg {
+  font-size: 13px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  display: none;
+}
+.msg.sucesso { background: #eafaf1; color: #1e8449; border: 1px solid #a9dfbf; }
+.msg.erro    { background: #fdedec; color: #c0392b; border: 1px solid #f1948a; }
+ 
