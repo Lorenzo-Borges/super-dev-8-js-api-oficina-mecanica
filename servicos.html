@@ -1,11 +1,37 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sistema Oficina Mecânica</title>
+<meta charset="UTF-8">
+<title>Serviços</title>
 </head>
+
 <body>
-    
+
+<h1>Cadastro de Serviços</h1>
+
+<label>Descrição:</label>
+<input id="descricao" type="text">
+
+<br><br>
+
+<label>Data do Serviço:</label>
+<input id="dataServico" type="date">
+
+<br><br>
+
+<label>ID do Veículo:</label>
+<input id="veiculoId" type="number">
+
+<br><br>
+
+<button onclick="criarServico()">Cadastrar Serviço</button>
+
+<br><br>
+
+<button onclick="listarServicos()">Listar Serviços</button>
+
+<script src="js/servicos.js"></script>
+
 </body>
 </html>
