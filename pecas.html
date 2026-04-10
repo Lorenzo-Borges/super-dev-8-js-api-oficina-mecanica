@@ -1,22 +1,120 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sistema Oficina Mecânica</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mecânica — Peças & Estoque</title>
+  <link rel="stylesheet" href="css/pecas.css" />
 </head>
 <body>
-    <div>
-        <h1 class="header">Cadastro Peças</h1>
-    </div>
-    <div>
-            <label for="nome">Nome da Peça:</label>
-            <input type="text" id="nome" name="nome" required>
-
-            <label for="codigo">Código:</label>
-            <input type="text" id="codigo" name="codigo" required>
-
-            <input type="submit" value="Cadastrar">
-    </div>
+ 
+  <header>
+    <h1>Mecânica</h1>
+    <nav>
+      <button class="tab-btn active" data-tab="pecas">Peças</button>
+      <button class="tab-btn" data-tab="estoque">Estoque</button>
+    </nav>
+  </header>
+ 
+  <main>
+ 
+    <!-- ===== ABA PEÇAS ===== -->
+    <section id="tab-pecas" class="tab-section active">
+ 
+      <div class="card">
+        <h2 id="form-pecas-titulo">Nova peça</h2>
+        <div id="msg-pecas" class="msg"></div>
+ 
+        <div class="form-grid">
+          <div class="field">
+            <label for="peca-nome">Nome *</label>
+            <input type="text" id="peca-nome" placeholder="Ex: Filtro de Óleo" />
+          </div>
+          <div class="field">
+            <label for="peca-codigo">Código *</label>
+            <input type="text" id="peca-codigo" placeholder="Ex: FO-1234" />
+          </div>
+        </div>
+ 
+        <div class="form-actions">
+          <button id="btn-salvar-peca">Salvar</button>
+          <button id="btn-cancelar-peca" class="btn-secondary hidden">Cancelar</button>
+        </div>
+      </div>
+ 
+      <div class="card">
+        <h2>Peças cadastradas</h2>
+        <table id="tabela-pecas">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Nome</th>
+              <th>Código</th>
+              <th>Ações</th>
+            </tr>
+          </thead>
+          <tbody id="tbody-pecas">
+            <tr><td colspan="4" class="vazio">Nenhuma peça encontrada.</td></tr>
+          </tbody>
+        </table>
+      </div>
+ 
+    </section>
+ 
+    <!-- ===== ABA ESTOQUE ===== -->
+    <section id="tab-estoque" class="tab-section">
+ 
+      <div class="card">
+        <h2 id="form-estoque-titulo">Novo registro de estoque</h2>
+        <div id="msg-estoque" class="msg"></div>
+ 
+        <div class="form-grid">
+          <div class="field">
+            <label for="estoque-peca">Peça</label>
+            <select id="estoque-peca">
+              <option value="">— selecione —</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="estoque-qtd">Quantidade *</label>
+            <input type="number" id="estoque-qtd" placeholder="Ex: 50" min="0" />
+          </div>
+          <div class="field">
+            <label for="estoque-preco">Preço (R$) *</label>
+            <input type="number" id="estoque-preco" placeholder="Ex: 35.90" step="0.01" min="0" />
+          </div>
+        </div>
+ 
+        <div class="form-actions">
+          <button id="btn-salvar-estoque">Salvar</button>
+          <button id="btn-cancelar-estoque" class="btn-secondary hidden">Cancelar</button>
+        </div>
+      </div>
+ 
+      <div class="card">
+        <h2>Registros de estoque</h2>
+        <table id="tabela-estoque">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Peça</th>
+              <th>Código</th>
+              <th>Qtd</th>
+              <th>Preço</th>
+              <th>Ações</th>
+            </tr>
+          </thead>
+          <tbody id="tbody-estoque">
+            <tr><td colspan="6" class="vazio">Nenhum registro encontrado.</td></tr>
+          </tbody>
+        </table>
+      </div>
+ 
+    </section>
+ 
+  </main>
+ 
+  <script src="/js/pecas.js"></script>
 </body>
 </html>
+ 
