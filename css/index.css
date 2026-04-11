@@ -1,0 +1,289 @@
+/* Configurações Gerais - Mantendo sua base */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+  font-size: 15px;
+  background: #f4f4f4;
+  /* Sua cor original */
+  color: #222;
+  /* Sua cor original */
+  line-height: 1.5;
+}
+
+/* Header Padronizado */
+header {
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+header h1 {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+/* Container de Conteúdo */
+main,
+.container {
+  max-width: 960px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+/* Estilo de Cards (usado em listas e formulários) */
+.card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  /* Sombra leve para profundidade */
+}
+
+.card h2 {
+  font-size: 1.1rem;
+  margin-bottom: 1.2rem;
+  color: #333;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 8px;
+}
+
+/* Formulários e Grids */
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  margin-bottom: 1.2rem;
+}
+
+.field {
+  margin-bottom: 1rem;
+}
+
+.field label {
+  display: block;
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: sans-serif;
+  background-color: #fff;
+}
+
+.field input:focus,
+.field select:focus {
+  outline: none;
+  border-color: #222;
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.05);
+}
+
+/* Botões - Mantendo o padrão #222 */
+.form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 1rem;
+}
+
+button,
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border: 1px solid #222;
+  border-radius: 6px;
+  background: #222;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  text-decoration: none;
+  text-align: center;
+  transition: opacity 0.2s;
+}
+
+button:hover,
+.btn:hover {
+  opacity: 0.8;
+}
+
+.btn-secondary {
+  background: transparent;
+  color: #222;
+}
+
+/* Tabelas Reutilizáveis */
+.table-container {
+  overflow-x: auto;
+  /* Garante que a tabela não quebre no celular */
+  background: #fff;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+th {
+  text-align: left;
+  padding: 12px;
+  border-bottom: 2px solid #eee;
+  color: #666;
+  font-size: 13px;
+  background: #fafafa;
+}
+
+td {
+  padding: 12px;
+  border-bottom: 1px solid #f0f0f0;
+  vertical-align: middle;
+}
+
+tr:hover {
+  background-color: #f9f9f9;
+}
+
+/* Botões de Ação na Tabela */
+.actions-cell {
+  display: flex;
+  gap: 5px;
+}
+
+.btn-editar,
+.btn-remover {
+  padding: 5px 10px;
+  font-size: 12px;
+  background: transparent;
+  border-radius: 4px;
+  border: 1px solid;
+  cursor: pointer;
+}
+
+.btn-editar {
+  color: #1a6fc4;
+  border-color: #1a6fc4;
+}
+
+.btn-editar:hover {
+  background: #1a6fc4;
+  color: #fff;
+}
+
+.btn-remover {
+  color: #c0392b;
+  border-color: #c0392b;
+}
+
+.btn-remover:hover {
+  background: #c0392b;
+  color: #fff;
+}
+
+/* Utilitários */
+.hidden {
+  display: none;
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* Reset de Links Gerais */
+a {
+  text-decoration: none;
+  /* Remove o sublinhado */
+  color: inherit;
+  /* Herda a cor do texto do pai (geralmente #222) */
+}
+
+/* Links que devem parecer Botões */
+a.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  /* Reutilizando suas cores */
+  background-color: #222;
+  color: #fff !important;
+  /* Força o texto a ser branco */
+  border: 1px solid #222;
+  padding: 8px 18px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+/* Link Secundário (como o 'Voltar' ou 'Cancelar') */
+a.btn-secondary {
+  background-color: transparent;
+  color: #222 !important;
+  border: 1px solid #ccc;
+}
+
+a.btn-secondary:hover {
+  background-color: #eee;
+  border-color: #222;
+}
+
+/* Estilo para links dentro do HEADER ou NAV */
+header a {
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+header a:hover {
+  color: #555;
+  /* Um cinza mais claro ao passar o mouse */
+}
+
+/* Centralização para Login e Recuperação */
+.login-page {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f4f4f4;
+}
+
+.login-container {
+  width: 100%;
+  max-width: 450px;
+  /* Deixa o card do login mais estreito */
+  margin: 0 auto;
+}
+
+.link-azul {
+  font-size: 13px;
+  color: #1a6fc4;
+  text-decoration: underline;
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* Garante que botões de login ocupem toda a largura */
+.login-container button.btn {
+  width: 100%;
+}

@@ -6,6 +6,33 @@
     <title>Sistema Oficina Mecânica</title>
 </head>
 <body>
-    
+    <div class="card">
+    <h2>Agendar Serviço</h2>
+    <form id="form-agendamento">
+        <div class="form-grid">
+            <div class="field">
+                <label>Data e Hora</label>
+                <input type="datetime-local" id="dataAgendamento" required>
+            </div>
+            <div class="field">
+                <label>Cliente</label>
+                <select id="clienteId" required>
+                    <option value="">Selecione um cliente...</option>
+                </select>
+            </div>
+        </div>
+        <div class="field">
+            <label>Descrição do Serviço</label>
+            <input type="text" id="descricao" placeholder="Ex: Troca de óleo" required>
+        </div>
+        <div class="form-actions">
+            <button type="submit" id="btn-salvar">Confirmar Agendamento</button>
+            <a href="index.html" class="btn btn-secondary">Voltar</a>
+        </div>
+    </form>
+</div>
+
+    <link rel="stylesheet" href="css/index.css">
+    <script src="js/agendamento.js"></script>
 </body>
 </html>
